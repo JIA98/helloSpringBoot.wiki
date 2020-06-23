@@ -8,7 +8,7 @@
  > + Postman을 활용하여 API 요청 및 응답 메시지를 보일 것
 
 #### 1) Main URL: http://localhost:9090/api/v1/ 
-![mainURL](./src/main/resources/result/mainURL.PNG)
+![mainURL](https://github.com/JIA98/helloSpringBoot/blob/master/src/main/resources/result/mainURL.PNG)
 
 #### 2) API method
 - Create/Add(POST): create new product
